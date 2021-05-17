@@ -1,4 +1,4 @@
-Documentation of the Ynvisible ECD Library
+Documentation of the Ynvisible ECD Arduino Library
 
 This library allows you to drive the Ynvisible Electrocromic Displays.
 
