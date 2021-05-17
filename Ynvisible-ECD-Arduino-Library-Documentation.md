@@ -4,7 +4,7 @@ This library allows you to drive the Ynvisible Electrocromic Displays on Arduino
 
 ## Download and including the library
 
-First you need to [download](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/releases/tag/1.0.0) the library and install it in the Arduino IDE. Then to include the library in your sketch use:
+First you need to [download](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/releases/tag/1.0.0) the library and [install](https://www.arduino.cc/en/guide/libraries#:~:text=In%20the%20Arduino%20IDE%2C%20navigate,ZIP%20Library''.) it on the Arduino IDE. Then to include the library in your sketch use:
 
 `#include <Ynvisible_ECD-1.0.0.h>`
 
