@@ -30,6 +30,8 @@ First you need to [download](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-
 
 ## Example Code
 
+Example code using the 1x7 segments display and to count from 0 to 9.
+
 ```
 #include <Ynvisible_ECD-1.0.0.h>
 
