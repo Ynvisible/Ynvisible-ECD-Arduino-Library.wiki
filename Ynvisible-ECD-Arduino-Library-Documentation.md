@@ -12,34 +12,50 @@ First you need to [download](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-
 
 `YNV_ECD(char counter_electrode, char counter_enable, char segments[], char number_of_segments, char driving_method, float supply_voltage);`
 
-* counter_electrode is the arduino pin number that controls the counter electrode.
-* counter_enable is the arduino pin number that enables the counter electrode.
-* segments is the array of arduino pin numbers that are connected to the display segments.
-* number_of_segments is the number of segments on the display.
-* driving_method is the method that the display is going to be drive. Could be 'P' for paralled driving method or 'S' for sequential driving method. 'P' is set by default.
-* supply_voltage is the voltage value for driving the display. Is 5.0 volts by default.
+* **counter_electrode** is the arduino pin number that controls the counter electrode.
+* **counter_enable** is the arduino pin number that enables the counter electrode.
+* **segments** is the array of arduino pin numbers that are connected to the display segments.
+* **number_of_segments** is the number of segments on the display.
+* **driving_method** is the method that the display is going to be drive. Could be 'P' for paralled driving method or 'S' for sequential driving method. 'P' is set by default.
+* **supply_voltage** is the voltage value for driving the display. Is 5.0 volts by default.
 
+## Variables of ECD object
+### Paralled driving method variables:
+
+* **float _par_reduction_voltage** - 
+* **int _par_switching_time** -
+
+### Sequencial driving method variables:
+		
+* **int _seq_reduction_time**
+* **int _seq_oxidation_time**
+* **float _seq_reduction_voltage**
+* **float _seq_oxidation_voltage**
+
+### Refreshing variables:
+* **int _ref_reduction_voltage**
+* **int _ref_reduction_time**
 
 ## Functions
 
 
-* [init()](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/ECD.init())
-* [refresh()](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/ECD.refresh())
-* [reset()](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/ECD.reset())
-* [set(next_state)](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/ECD.set(next_state))
+* [**init()**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/ECD.init())
+* [**refresh()**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/ECD.refresh())
+* [**reset()**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/ECD.reset())
+* [**set(next_state)**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/ECD.set(next_state))
 
 ## Example Code
 
-Example code using the 1x7 segments display and to count from 0 to 9.
+Example code using the Ynvisible ECD Arduino Library to drive a 1x7 segments display. The step-by-step tutorial can be found [here](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/Tutorial).
 
 ```
 #include <Ynvisible_ECD-1.0.0.h>
 
 //Arduino variables
-char segments[15] = {15,26,25,10,8,7,6,5,21,20,24,23,4,3,2}; //Arduino Pins that are connect to the display segments
-char com = 9; //Arduino Pin that is connect to the display common
-char com_enable = 16; //Arduino Pin that is connect to the display common enable
-char segment_count = 15; //number of segments available                 
+char segments[7] = {4,5,6,7,8,9,10}; //Arduino Pins that are connect to the display segments
+char com = 3; //Arduino Pin that is connect to the display common
+char com_enable = 11; //Arduino Pin that is connect to the display common enable
+char segment_count = 7; //number of segments available                 
 
 //1x7 display electrode pinout configuration
 int _1x7_seven_1[7] = {6,5,4,3,2,0,1};
