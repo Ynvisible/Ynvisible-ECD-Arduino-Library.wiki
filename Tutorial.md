@@ -14,7 +14,9 @@
 ## CONNECTING THE COMPONENTS
 1. Connect the Arduino to the display adapter using circuit on the image below.
 
-1. Insert the display in the connector on the adapter board. Make sure that the display electrodes are well aligned with the connector electrodes. **The leftmost display electrode must be connected to the leftmost electrode in the connector.**
+![](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/blob/main/images/Arduino_Adapter.png)
+
+2. Insert the display in the connector on the adapter board. Make sure that the display electrodes are well aligned with the connector electrodes. **The leftmost display electrode must be connected to the leftmost electrode in the connector.**
 
 ## ADD THE LIBRARY TO THE ARDUINO IDE
 1. Install and open Arduino IDE
