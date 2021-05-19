@@ -33,8 +33,8 @@ First you need to [download](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-
 * **float _seq_oxidation_voltage** - Variable that sets the oxidation voltage value in sequential driving method. The value should be between 0 and -5 V, default is -3 V. Lower oxidation voltage means more contrast in bright state.
 
 ### Refreshing variables:
-* **int _ref_reduction_voltage**
-* **int _ref_reduction_time**
+* **int _ref_reduction_voltage** - Variable that sets the reduction voltage value when the refresh function is called. The value should be between 0 and 5 V, default is 2,6 V. Higher reduction voltage means more contrast in dark state and less contrast in bright state while lower reduction voltage means more contrast in bright state and less in dark state.
+* **int _ref_reduction_time** - Variable that sets the refresh time when the refresh function is called. The value is in milliseconds, the default value is 500 ms. Longer switching time generally means better contrast but it should not be longer than necessary as that influences display lifetime.
 
 ## Functions
 
