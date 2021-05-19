@@ -20,7 +20,7 @@ First you need to [download](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-
 * **supply_voltage** is the voltage value for driving the display. Is 5.0 volts by default.
 
 ## Variables of ECD object
-### Paralled driving method variables:
+### Parallel driving method variables:
 
 * **float _par_reduction_voltage** - 
 * **int _par_switching_time** -
