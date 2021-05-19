@@ -29,10 +29,7 @@ First you need to [download](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-
 
 * [**float _par_reduction_voltage**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/float_par_reduction_voltage)
 
-Variable that sets the reduction voltage value in paralel driving method. The value should be between 0 and 5 V, default is 2,6 V. Higher reduction voltage means more contrast in dark state and less contrast in bright state while lower reduction voltage means more contrast in bright state and less in dark state.
 * [**int _par_switching_time**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/int_par_switching_time)
-
-Variable that sets the switching time in paralel driving method. The value is in milliseconds, the default value is 2200 ms. Longer switching time generally means better contrast but it should not be longer than necessary as that influences display lifetime.
 
 ### Sequencial driving method variables:
 
