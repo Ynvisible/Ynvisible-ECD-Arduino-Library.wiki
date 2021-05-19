@@ -1,5 +1,5 @@
 ## Description:
-Variable that sets the method in which the display is going to be driven. Could be 'P' for paralled driving method (the segments are all updated at once) or 'S' for sequential driving method (the segments that need to be oxidated will be done first and after the segments that need to be reduced). 
+Variable that sets the reduction voltage value in paralel driving method. The value should be between 0 and 5 V. Higher reduction voltage means more contrast in dark state and less contrast in bright state while lower reduction voltage means more contrast in bright state and less in dark state.
 ## Default:
-'P' is set by default.
+2.6 is set by default.
 ## Example:
