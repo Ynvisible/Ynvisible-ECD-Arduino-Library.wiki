@@ -24,28 +24,21 @@ First you need to [download](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-
 
 * [**char _driving_method**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/char_driving_method)
 
-
 ### Parallel driving method variables:
 
 * [**float _par_reduction_voltage**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/float_par_reduction_voltage)
-
 * [**int _par_switching_time**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/int_par_switching_time)
 
 ### Sequencial driving method variables:
 
 * [**int _seq_reduction_time**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/int_seq_reduction_time)		
-
 * [**int _seq_oxidation_time**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/int_seq_oxidation_time)	
-
 * [**float _seq_reduction_voltage**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/float_seq_reduction_voltage)	
-
 * [**float _seq_oxidation_voltage**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/float_seq_oxidation_voltage)
 
 ### Refreshing variables:
 * [**int _ref_reduction_voltage**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/int_ref_reduction_voltage)
-Variable that sets the reduction voltage value when the refresh function is called. The value should be between 0 and 5 V, default is 2,6 V. Higher reduction voltage means more contrast in dark state and less contrast in bright state while lower reduction voltage means more contrast in bright state and less in dark state.
 * [**int _ref_reduction_time**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/int_ref_reduction_time)
-Variable that sets the refresh time when the refresh function is called. The value is in milliseconds, the default value is 500 ms. Longer switching time generally means better contrast but it should not be longer than necessary as that influences display lifetime.
 
 ## Functions
 
