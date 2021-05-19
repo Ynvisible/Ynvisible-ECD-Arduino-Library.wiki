@@ -22,15 +22,15 @@ First you need to [download](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-
 ## Variables of ECD object
 ### Parallel driving method variables:
 
-* **float _par_reduction_voltage** - 
-* **int _par_switching_time** - 
+* **float _par_reduction_voltage** - Variable that sets the reduction voltage value in paralel driving method. The value should be between 0 and 5 V, default is 2,6 V. Higher reduction voltage means more contrast in dark state and less contrast in bright state while lower reduction voltage means more contrast in bright state and less in dark state.
+* **int _par_switching_time** - Variable that sets the switching time in paralel driving method. The value is in milliseconds, the default value is 2200 ms. Longer switching time generally means better contrast but it should not be longer than necessary as that influences display lifetime.
 
 ### Sequencial driving method variables:
 		
-* **int _seq_reduction_time**
-* **int _seq_oxidation_time**
-* **float _seq_reduction_voltage**
-* **float _seq_oxidation_voltage**
+* **int _seq_reduction_time** - Variable that sets the reduction time in sequential driving method. The value is in milliseconds, the default value is 1000 ms. Longer switching time generally means better contrast but it should not be longer than necessary as that influences display lifetime.
+* **int _seq_oxidation_time** - 
+* **float _seq_reduction_voltage** - 
+* **float _seq_oxidation_voltage** - 
 
 ### Refreshing variables:
 * **int _ref_reduction_voltage**
