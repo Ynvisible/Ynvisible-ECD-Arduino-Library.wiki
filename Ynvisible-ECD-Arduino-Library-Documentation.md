@@ -34,16 +34,12 @@ First you need to [download](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-
 ### Sequencial driving method variables:
 
 * [**int _seq_reduction_time**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/int_seq_reduction_time)		
-Variable that sets the reduction time in sequential driving method. The value is in milliseconds, the default value is 1000 ms. Longer reduction time generally means better contrast in dark state but it should not be longer than necessary as that influences display lifetime.
 
 * [**int _seq_oxidation_time**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/int_seq_oxidation_time)	
-Variable that sets the oxidation time in sequential driving method. The value is in milliseconds, the default value is 1000 ms. Longer switching time generally means better contrast in bright state but it should not be longer than necessary as that influences display lifetime.
 
 * [**float _seq_reduction_voltage**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/float_seq_reduction_voltage)	
-Variable that sets the reduction voltage value in sequential driving method. The value should be between 0 and 5 V, default is 3 V. Higher reduction voltage means more contrast in dark state.
 
 * [**float _seq_oxidation_voltage**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/float_seq_oxidation_voltage)
-Variable that sets the oxidation voltage value in sequential driving method. The value should be between 0 and -5 V, default is -3 V. Lower oxidation voltage means more contrast in bright state.
 
 ### Refreshing variables:
 * [**int _ref_reduction_voltage**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/int_ref_reduction_voltage)
