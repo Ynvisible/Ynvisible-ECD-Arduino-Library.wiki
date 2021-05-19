@@ -22,7 +22,7 @@ First you need to [download](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-
 ## Variables of the ECD object
 ### General variables:
 
-* [**char _driving_method**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/char _driving_method)
+* [**char _driving_method**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/char_driving_method)
 
 
 ### Parallel driving method variables:
