@@ -19,7 +19,12 @@ First you need to [download](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-
 * **driving_method** is the method that the display is going to be drive. Could be 'P' for paralled driving method or 'S' for sequential driving method. 'P' is set by default.
 * **supply_voltage** is the voltage value for driving the display. Is 5.0 volts by default.
 
-## Variables of ECD object
+## Variables of the ECD object
+### General variables:
+
+* **char _driving_method** - Variable that sets the method in which the display is going to be driven. Could be 'P' for paralled driving method (the segments are all updated at once) or 'S' for sequential driving method (the segments that need to be oxidated will be done first and after the segments that need to be reduced). 'P' is set by default.
+
+
 ### Parallel driving method variables:
 
 * **float _par_reduction_voltage** - Variable that sets the reduction voltage value in paralel driving method. The value should be between 0 and 5 V, default is 2,6 V. Higher reduction voltage means more contrast in dark state and less contrast in bright state while lower reduction voltage means more contrast in bright state and less in dark state.
