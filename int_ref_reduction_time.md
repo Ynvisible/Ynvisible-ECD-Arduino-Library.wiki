@@ -1,5 +1,7 @@
 ## Description:
-Variable that sets the method in which the display is going to be driven. Could be 'P' for paralled driving method (the segments are all updated at once) or 'S' for sequential driving method (the segments that need to be oxidated will be done first and after the segments that need to be reduced). 
+Variable that sets the refresh time when the refresh function is called. The value unit is milliseconds. 
+
+Longer switching time generally means better contrast but it should not be longer than necessary as that influences display lifetime.
 ## Default:
-'P' is set by default.
+500 is set by default.
 ## Example:
