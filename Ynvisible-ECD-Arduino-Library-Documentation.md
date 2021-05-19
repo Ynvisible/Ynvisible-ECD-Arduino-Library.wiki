@@ -22,7 +22,7 @@ First you need to [download](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-
 ## Variables of the ECD object
 ### General variables:
 
-* **char _driving_method** - Variable that sets the method in which the display is going to be driven. Could be 'P' for paralled driving method (the segments are all updated at once) or 'S' for sequential driving method (the segments that need to be oxidated will be done first and after the segments that need to be reduced). 'P' is set by default.
+* [**char _driving_method**](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/wiki/char _driving_method)
 
 
 ### Parallel driving method variables:
