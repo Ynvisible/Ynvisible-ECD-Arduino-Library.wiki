@@ -23,7 +23,7 @@ First you need to [download](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-
 ### Parallel driving method variables:
 
 * **float _par_reduction_voltage** - 
-* **int _par_switching_time** -
+* **int _par_switching_time** - 
 
 ### Sequencial driving method variables:
 		
