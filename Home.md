@@ -1,3 +1,4 @@
+# Ynvisible ECD Arduino Library Documentation
 Welcome to the Ynvisible-ECD-Arduino-Library wiki!
 
 Here you can find all the documentation to use the Ynvisible ECD Arduino Library.
