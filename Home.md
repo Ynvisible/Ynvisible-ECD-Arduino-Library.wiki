@@ -1,10 +1,5 @@
 This is the documentation for the Ynvisible Epaper Library for Arduino. This library allows you to control Ynvisible E-paper displays with Driver 4.2.
 
-## Compatiblity
-This library is designed for [Driver 4.2](https://www.ynvisible.com/product/display-driver). 
-
-<img src="https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/blob/main/images/driver.jpeg" width="300">
-
 ## Installation
 
 [Download the library here](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/releases/tag/1.0.0) and [install](https://www.arduino.cc/en/guide/libraries#:~:text=In%20the%20Arduino%20IDE%2C%20navigate,ZIP%20Library''.) it on the Arduino IDE. Include the library in your sketch with the following:
