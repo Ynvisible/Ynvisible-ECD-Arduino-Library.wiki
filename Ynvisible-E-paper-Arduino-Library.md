@@ -1,12 +1,6 @@
 Welcome to the Ynvisible-ECD-Arduino-Library wiki!
 
-Here you can find all the documentation to use the Ynvisible ECD Arduino Library.
-
-# Ynvisible ECD Arduino Library Documentation
-
-Documentation of the Ynvisible ECD Arduino Library
-
-This library allows you to drive the Ynvisible Electrocromic Displays on Arduino Devices.
+Here you can find all the documentation to use the Ynvisible ECD Arduino Library. This library allows you to drive the Ynvisible Electrocromic Displays on Arduino Devices.
 
 ## Download and including the library
 
