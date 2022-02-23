@@ -1,4 +1,4 @@
-This is the documentation for the Ynvisible Epaper Library for Arduino.
+This is the documentation for the Ynvisible Epaper Library for Arduino. This library allows you to control Ynvisible E-paper displays with Driver 4.2.
 
 ## Compatiblity
 This library is designed for Driver 4.2. 
