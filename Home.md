@@ -7,7 +7,7 @@ This library is designed for Driver 4.2.
 
 ## Download and include the library
 
-First you need to [download](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/releases/tag/1.0.0) the library and [install](https://www.arduino.cc/en/guide/libraries#:~:text=In%20the%20Arduino%20IDE%2C%20navigate,ZIP%20Library''.) it on the Arduino IDE. Then to include the library in your sketch use:
+[Download the library here](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/releases/tag/1.0.0) and [install](https://www.arduino.cc/en/guide/libraries#:~:text=In%20the%20Arduino%20IDE%2C%20navigate,ZIP%20Library''.) it on the Arduino IDE. To include the library in your sketch use:
 
 `#include <Ynvisible_ECD-1.0.0.h>`
 
