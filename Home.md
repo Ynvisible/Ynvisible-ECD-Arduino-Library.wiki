@@ -2,9 +2,8 @@ This is the documentation for the Ynvisible Epaper Library for Arduino.
 
 ## Compatiblity
 This library is designed for Driver 4.2. 
-![Driver 4.2](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/blob/main/images/driver.jpeg | width=100)
 
-<img src="https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/blob/main/images/driver.jpeg" width="100" height="100">
+<img src="https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/blob/main/images/driver.jpeg" width="300">
 
 ## Download and include the library
 
