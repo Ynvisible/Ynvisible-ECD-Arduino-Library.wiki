@@ -1,4 +1,4 @@
-This is the documentation for the Ynvisible Epaper Library for Arduino. The purpose of the driver is to send I2C commands. 
+This is the documentation for the Ynvisible Epaper Library for Arduino. This software is sending commands to the drivers via I2C.
 
 ## Download and include the library
 
