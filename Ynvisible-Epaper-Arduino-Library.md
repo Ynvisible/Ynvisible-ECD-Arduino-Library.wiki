@@ -1,8 +1,6 @@
-Welcome to the Ynvisible-ECD-Arduino-Library wiki!
+This is the documentation for the Ynvisible Epaper Library for Arduino. The purpose of the driver is to send I2C commands. 
 
-Here you can find all the documentation to use the Ynvisible ECD Arduino Library. This library allows you to drive the Ynvisible Electrocromic Displays on Arduino Devices.
-
-## Download and including the library
+## Download and include the library
 
 First you need to [download](https://github.com/Ynvisible/Ynvisible-ECD-Arduino-Library/releases/tag/1.0.0) the library and [install](https://www.arduino.cc/en/guide/libraries#:~:text=In%20the%20Arduino%20IDE%2C%20navigate,ZIP%20Library''.) it on the Arduino IDE. Then to include the library in your sketch use:
 
